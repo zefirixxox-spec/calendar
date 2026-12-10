@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="./script.js" defer></script>
+    <style>
+      body {
+        padding-top: 150px;
+      }
+      .wrapper {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        text-align: center;
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+        row-gap: 10px;
+      }
+      .month-year {
+        grid-column: span 5;
+      }
+      .today {
+        background-color: yellow;
+      }
+      .date-number {
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        border: 1px solid red;
+        /* display: flex;
+            justify-content: center;
+            align-items: center; */
+        align-content: center;
+      }
+      .prev,
+      .next {
+        width: 50px;
+        height: 50px;
+        border-radius: 10px;
+        font-size: 32px;
+      }
+      .month-year{
+        text-transform: uppercase;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <button class="prev">p</button>
+      <div class="month-year"></div>
+      <button class="next">n</button>
+
+      <div class="day-of-week">Sun</div>
+      <div class="day-of-week">Mon</div>
+      <div class="day-of-week">Tue</div>
+      <div class="day-of-week">Wen</div>
+      <div class="day-of-week">Thu</div>
+      <div class="day-of-week">Fr</div>
+      <div class="day-of-week">Sat</div>
+
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+      <div class="date-number"></div>
+    </div>
+  </body>
+</html>
